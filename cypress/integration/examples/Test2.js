@@ -1,8 +1,10 @@
-/// <reference types="Cypress" />
+/// <reference types="cypress" />
 
 describe('My Second Test Suite', () => {
   it('My Second Test Case', () => {
     cy.visit('https://rahulshettyacademy.com/seleniumPractise/#/');
+    
+    // Add items to cart and proceed to checkout
     cy.get('.search-keyword').type('ca');
     cy.wait(2000);
     
